@@ -37,7 +37,7 @@ Hi,
 
 ## Review words
 
-Birchwords 可以同步你所有的單字查詢記錄，並且透過登入 https://birchwords.co
+Birchwords 可以同步你所有的單字查詢記錄，並且透過登入 https://birchwords.co (須事先透過Chrome plugin Email註冊帳號)
 
 
 可以搭配我們 AI智慧推薦演算法，幫你高效複習單字。
