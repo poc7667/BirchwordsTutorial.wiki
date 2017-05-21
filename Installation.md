@@ -1,8 +1,3 @@
-# Introduction
-
-
-
-# Tutorial
 
 ## Effective learning vocabularies
 
